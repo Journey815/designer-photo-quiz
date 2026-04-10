@@ -159,7 +159,7 @@ const QuizEngine = (() => {
   }
 
   function getShareText(results) {
-    return `📷 Photo Level Check 결과\n\n종합: ${results.overallLevel.emoji} ${results.overallLevel.label} (${results.totalCorrect}/${results.total}, ${results.percentage}%)\n기술: ${results.tech.level.emoji} ${results.tech.level.label} (${results.tech.correct}/${results.tech.total})\n미학: ${results.aesthetic.level.emoji} ${results.aesthetic.level.label} (${results.aesthetic.correct}/${results.aesthetic.total})\n\n디자이너를 위한 사진 퀴즈, 나도 도전!`;
+    return `Photo Level Check\n\n종합  ${results.overallLevel.label} · ${results.totalCorrect}/${results.total} (${results.percentage}%)\nTechnical  ${results.tech.level.label} · ${results.tech.correct}/${results.tech.total}\nAesthetic  ${results.aesthetic.level.label} · ${results.aesthetic.correct}/${results.aesthetic.total}\n\n디자이너를 위한 사진 수준 측정 퀴즈.`;
   }
 
   return {
